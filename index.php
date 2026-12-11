@@ -7,8 +7,8 @@
 //  Uzcard callback: <bot manzili>?uzcard_cb=1
 //  Menyuni yangilash: <bot manzili>?setcmd=1
 // ============================================================
-define('API_KEY', "9058553959:AAHECeXbrHre6e20vC9TAX-c6BvxbhNBYMI");
-$OWNER = "7651404790"; // O'zingizning Telegram ID'ingizni yozing!
+define('API_KEY', getenv('BOT_TOKEN') ?: '');
+$OWNER = getenv('ADMIN_ID') ?: '';
 
 chdir(__DIR__);
 error_reporting(0);
